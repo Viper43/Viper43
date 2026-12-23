@@ -1,0 +1,26 @@
+cms
+desc
+Developed RESTful API endpoints using .NET Core and Entity Framework to implement backend business logic and enable efficient data operations.
+
+• Designed and executed unit test cases using the xUnit testing framework to validate application functionality, identify defects, and improve code reliability.
+
+• Developed and maintained CI/CD pipelines using GitHub Actions to automate build and deployment processes, enabling consistent, reliable, and streamlined application releases.
+
+
+  MFI 360 – Microfinance Industry Analytics Platform
+Technologies: C#, .NET Core, ASP.NET Web API, Entity Framework, Angular, Microsoft SQL Server, xUnit, GitHub Actions
+- Developed and enhanced enterprise application features for the MFI 360 platform, collaborating with product and business teams to deliver business-driven functionality.
+- Designed and developed RESTful APIs and backend services using .NET Core and Entity Framework, supporting batch registration workflows for 100+ Asset Management Companies (AMCs).
+- Implemented unit test cases using xUnit to validate backend functionality and ensure application reliability.
+- Developed and maintained CI/CD pipelines using GitHub Actions to automate application build and deployment processes.
+
+
+  ICRA desc
+
+  Developed and enhanced enterprise applications and analytics features using .NET Core, Angular and Microsoft SQL Server, collaborating with product and business teams.
+• Designed and developed RESTful APIs and backend services for the MFI 360 platform, supporting batch registration workflows for 100+ Asset Management Companies (AMCs).
+• Developed an ordinal logistic regression model to forecast sub-sovereign credit rating movements using macroeconomic indicators, supporting explainable credit risk analysis.
+• Automated reporting workflows and improved application functionality, reducing report generation time by up to 70%.
+• Improved application reliability through unit testing, increasing test coverage to 80% and contributing to a 40% reduction in production defects.
+• Automated CI/CD pipelines and client onboarding workflows, reducing deployment time by approximately 60%.
+• Utilised AI-assisted development tools, including GitHub Copilot and ChatGPT, to improve development and debugging workflows.
